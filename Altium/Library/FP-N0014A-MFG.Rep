@@ -1,0 +1,12 @@
+Export log for : FP-N0014A-MFG.Rep
+AddingPadStyle (Default)
+AddingPadStyle P:SX49Y49D301
+AddingPadStyle P:EX49Y49D301
+Adding ViaStyle (Default)
+Adding TextStyle (Default)
+Adding TextStyle T:H39W4
+Adding PatternDef FP-N0014A-MFG
+      Warning: Unexpected ComponentBody Object Found On Layer Mechanical13.
+Adding CompDef FP-N0014A-MFG
+ 
+EndLog

@@ -1,0 +1,4 @@
+* source MIKU
+R_R3         N01095 VCC  1k  
+R_R1         N01174 N01095  1k  
+R_R2         N02187 VCC  1k  
